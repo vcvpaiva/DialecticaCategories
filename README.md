@@ -1,6 +1,8 @@
 # Dialectica Categories
 A place to collect  work on dialectica categories. 
 
+A full bibliography of Dialectica work is in [DialecticaBibliography.md](DialecticaBibliography.md).
+
 ## Recent work
 
 * With Colin Bloomfield and Peter Jipsen, [Dialectica Categories over Heyting Algebras](https://arxiv.org/abs/2607.23430), arXiv 2026. Talk "Small Dialectica Categories" at TACL 2026 ([slides](https://iphils.uj.edu.pl/tacl/slides/depaiva.pdf)).
