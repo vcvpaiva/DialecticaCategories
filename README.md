@@ -160,7 +160,7 @@ Work by others related to dialectica categories is listed in [related-work.md](r
 
 Some folders here are not about dialectica categories:
 
-* [EcumenicalLogic](EcumenicalLogic/readme.md): work on ecumenical logics with Luiz Carlos Pereira and Elaine Pimentel.
+* Work on ecumenical logics has moved to its own repository, [EcumenicalLogic](https://github.com/vcvpaiva/EcumenicalLogic).
 * [IMLA](IMLA/readme.md): intuitionistic modal logics and the IMLA workshops.
 * [xSLAM](xSLAM/readme.md): the xSLAM project on explicit substitutions and linear abstract machines, recovered from the old Birmingham pages.
 * [OPLSS2025](OPLSS2025/readme.md): slides for the Oregon Programming Languages Summer School 2025.
