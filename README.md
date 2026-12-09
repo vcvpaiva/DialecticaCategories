@@ -10,7 +10,7 @@ A full bibliography of Dialectica work is in [DialecticaBibliography.md](Dialect
 * With Elena Di Lavore and Wilmer Leal, [Dialectica Petri Nets](https://arxiv.org/abs/2105.12801), Fundamenta Informaticae 194(3), 2025.
 * With Jose Siqueira, Dialectica for Constructible Falsity, in the volume in honour of Andréa Loparić, 2025 ([corrected preprint](https://github.com/vcvpaiva/Manuscripts/blob/main/DialStrongNegation-1.pdf)).
 
-Current drafts and lab notes on Dialectica constructions (lenses, polynomials, games, partial compilers, counter monads, lineale-valued sets, parametrised recursion, Dialectica over monoidal bases and over a topos, factorization systems) are in my [Manuscripts](https://github.com/vcvpaiva/Manuscripts) repository. Open problems are collected in [OpenProblems](OpenProblems.md).
+Current drafts and lab notes on Dialectica constructions (lenses, polynomials, games, partial compilers, counter monads, lineale-valued sets, parametrised recursion, Dialectica over monoidal bases and over a topos, factorization systems) are in my [Manuscripts](https://github.com/vcvpaiva/Manuscripts) repository. Old open problems are collected in [OpenProblems](OpenProblems.md), needs updating.
 
 My work:
 
